@@ -1,0 +1,1982 @@
+wifi log start sdcard_is_insert
+uvc u32cnt=138, fps: 28, bitrate: 16560 KB/s
+uvc u32cnt=148, fps: 29, bitrate: 17760 KB/s
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+------------------------------NORMAL_SIGNAL signal=14  tx_info_msg=0 set bitrate 2048M
+------------------------------LOW_SIGNAL signal=14 tx_info_msg=0 set bitrate 800
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+ aa  ff  7  2  ce  14  1e  2  19  2  1  0  66 
+new connect ip=0.0.0.0 fd=37
+new connect ip=172.16.10.10 fd=38
+new connect ip=172.16.10.10 fd=39
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c0038: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c003c: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:i2c_write
+i2c_num:0x2, dev_addr:0x42; reg_addr:0xf3; data:0x0; reg_width: 1; data_width: 1.
+[END]
+-------------------------close flow-----------
+------------------------------NORMAL_SIGNAL signal=53  tx_info_msg=0 set bitrate 2048M
+[;31m[Warn] timeout.[0m
+------------------------------NORMAL_SIGNAL signal=65  tx_info_msg=0 set bitrate 3560M
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:i2c_write
+i2c_num:0x2, dev_addr:0x42; reg_addr:0xf3; data:0xff; reg_width: 1; data_width: 1.
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c0038: 0x00001C01 --> 0x00001C00 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c003c: 0x00001C01 --> 0x00001C00 
+[END]
+-------------------------open flow-----------
+uvc u32cnt=56, fps: 1, bitrate: 311 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c0038: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c003c: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:i2c_write
+i2c_num:0x2, dev_addr:0x42; reg_addr:0xf3; data:0x0; reg_width: 1; data_width: 1.
+[END]
+-------------------------close flow-----------
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+new connect ip=172.16.10.10 fd=40
+local pic
+[;31m[Warn] timeout.[0m
+---720p photo 
+--photo_1280=1 
+-----jpg_str_len=210175 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080655_00.JPG -rf 
+[;31m[Warn] timeout.[0m
+---2k photo 
+--photo_1280=0 
+[;31m[Warn] timeout.[0m
+tcp_connected=0
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+[;31m[Warn] timeout.[0m
+etic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+crc languang gps is error
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+new connect ip=172.16.10.10 fd=40
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---720p photo 
+--photo_1280=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-----jpg_str_len=36929 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080248_00.JPG -rf 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---2k photo 
+--photo_1280=0 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+tcp_connected=0
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+new connect ip=172.16.10.10 fd=40
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---720p photo 
+--photo_1280=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-----jpg_str_len=37011 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080254_00.JPG -rf 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---2k photo 
+--photo_1280=0 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+tcp_connected=0
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=149, fps: 30, bitrate: 17880 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+crc languang gps is error
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=150, fps: 30, bitrate: 18000 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c0038: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c003c: 0x00001C00 --> 0x00001C01 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:i2c_write
+i2c_num:0x2, dev_addr:0x42; reg_addr:0xf3; data:0x0; reg_width: 1; data_width: 1.
+[END]
+-------------------------close flow-----------
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+crc languang gps is error
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+recording, cann't take photo
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+crc languang gps is error
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+new connect ip=172.16.10.10 fd=40
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---720p photo 
+--photo_1280=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-----jpg_str_len=37369 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080629_00.JPG -rf 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+---2k photo 
+--photo_1280=0 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+local pic
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+new connect ip=172.16.10.10 fd=41
+new connect ip=172.16.10.10 fd=42
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---720p photo 
+--photo_1280=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-----jpg_str_len=37196 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080633_00.JPG -rf 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---2k photo 
+--photo_1280=0 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---720p photo 
+--photo_1280=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+-----jpg_str_len=36821 
+-free photo buf 
+delete rm /mnt/sd/picture/20240501_080638_00.JPG -rf 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+---2k photo 
+--photo_1280=0 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+tcp_connected=0
+tcp_connected=0
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+new connect ip=172.16.10.10 fd=39
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+[;31m[Warn] timeout.[0m
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:i2c_write
+i2c_num:0x2, dev_addr:0x42; reg_addr:0xf3; data:0xff; reg_width: 1; data_width: 1.
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c0038: 0x00001C01 --> 0x00001C00 
+[END]
+*** Board tools : ver0.0.1_20121120 *** 
+[debug]: {/home/yushunting/XMediaIPCLinuxV100R002C00SPC030/release/sdk_temp/source/rootfs/regtools/source/utils/cmdshell.c:151}cmdstr:xmmm
+0x112c003c: 0x00001C01 --> 0x00001C00 
+[END]
+-------------------------open flow-----------
+uvc u32cnt=96, fps: 1, bitrate: 364 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+send buffer areach to 12
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+send buffer areach to 12
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+------------------------------NORMAL_SIGNAL signal=17  tx_info_msg=0 set bitrate 2048M
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+------------------------------LOW_SIGNAL signal=6 tx_info_msg=0 set bitrate 800
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+uvc u32cnt=151, fps: 30, bitrate: 18120 KB/s
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
+Geomagnetic calibration starts, pan tilt does not work Kaiyuntai=1 
